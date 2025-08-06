@@ -1,0 +1,45 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Fixed header menu */
+.nav-menu {
+    overflow: hidden;
+    background-color: #fff;
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100%;
+  }
+  
+  /* Links within header menu */
+  .nav-menu a {
+    float: left;
+    display: block;
+    color: #91B0DF;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    letter-spacing: 5px;
+  }
+  
+  /* Change color of links upon hover */
+  .nav-menu a:hover {
+    background: #91B0DF;
+    color: #fff;
+  }
+
+  .right-menu {
+    float: right;
+  }
+
+  body {
+    background-size: 40px 40px;
+    background-image: radial-gradient(circle, #BEBEBE 1px, rgba(0, 0, 0, 0) 1px);
+    font-family: 'Fuzzy Bubbles', cursive;
+  }
+
+  #about-header {
+    margin-top: 100px;
+    padding: 0 20px;
+    color: #684536;
+    text-align: center;
+  }

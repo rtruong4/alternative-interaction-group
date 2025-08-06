@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Zot Mood</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Fixed header menu -->
+  <div class = "nav-menu">
+    <a href = "/">Zot Mood</a>
+    <div class = "right-menu">
+      <a href = "/">About</a>
+      <a href = "/track-mood">Track Mood</a>
+      <a href = "/view-log">View Log</a>
+    </div>
+  </div>
+
+  <div id = "track-mood">
+    <h1>What are you feeling right now?</h1>
+    <p>Based on what you are currently feeling, use the corresponding hand gesture to log your mood. Please allow access to your camera for the hand gesture detection to work.</p>
+  </div>
+
+  <div class = "mood-types">
+    <div>
+      <img src="assets/happy.jpg" alt="Happy face">
+      <p class="emotion">happy</p>
+      <p>two open hands</p>
+    </div>
+    <div>
+      <img src="assets/calm.jpg" alt="Calm face">
+      <p class="emotion">calm</p>
+      <p>open hand</p>
+    </div>
+    <div>
+      <img src="assets/angry.jpg" alt="Angry face">
+      <p class="emotion">angry</p>
+      <p>two closed hands</p>
+    </div>
+    <div>
+      <img src="assets/sad.jpg" alt="Sad face">
+      <p class="emotion">sad</p>
+      <p>closed hand</p>
+    </div>
+    <div>
+      <img src="assets/neutral.jpg" alt="Neutral face">
+      <p class="emotion">neutral</p>
+      <p>one open hand & one closed hand</p>
+    </div>
+    <div>
+      <img src="assets/tired.jpg" alt="Tired face">
+      <p class="emotion">tired</p>
+      <p>hand pinching</p>
+    </div>
+    <div>
+      <img src="assets/excited.jpg" alt="Excited face">
+      <p class="emotion">excited</p>
+      <p>one open hand & one hand pointing</p>
+    </div>
+  </div>
+
+  <app-handtracker (onPrediction)="prediction($event)"></app-handtracker>
+
+  <!-- <div [innerHTML]="gesture"></div> -->
+
+  <!-- <button id="get-mood" (click)="getMood()">Record Mood</button> -->
+
+  <div *ngIf="mood_data">
+    <img src={{mood_data[0]}} alt="hi">
+  </div>
+
+  <div>
+      <input [(ngModel)] = "inputValue">
+
+      <button (click)="addItem(inputValue)">Add item</button>
+  </div>
+  <app-root></app-root>
+</body>
+</html>

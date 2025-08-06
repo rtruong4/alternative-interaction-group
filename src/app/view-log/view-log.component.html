@@ -1,0 +1,38 @@
+<!-- <app-handtracker (onPrediction)="prediction($event)"></app-handtracker>
+
+<div [innerHTML]="gesture"></div> -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Zot Mood</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Fixed header menu -->
+  <div class = "nav-menu">
+    <a href = "/">Zot Mood</a>
+    <div class = "right-menu">
+      <a href = "/">About</a>
+      <a href = "/track-mood">Track Mood</a>
+      <a href = "/view-log">View Log</a>
+    </div>
+  </div>
+
+  <div id = "view-log">
+    <h1>Mood Diary</h1>
+    <div>
+        <button (click)="printItems()">Print items</button>
+    </div>
+  </div>
+
+  <!-- <app-root></app-root> -->
+</body>
+</html>
